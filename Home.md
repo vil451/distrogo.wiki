@@ -1,3 +1,3 @@
 Welcome to the distrogo wiki!
 
-[Knowledge Base]
+## Knowledge Base
